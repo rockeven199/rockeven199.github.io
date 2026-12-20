@@ -1,0 +1,114 @@
+@import "./global.scss";
+
+// 页面顶部导航栏
+nav {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: $card-bgColor;
+  height: 50px;
+  font-size: 15px;
+  color: $global-font-color;
+  overflow: hidden;
+  transition: all 0.6s;
+
+  .nav-title {
+    position: absolute;
+    left: 1vw;
+    top: 2.5px;
+    font-weight: bold;
+    height: 43px;
+    display: inline-flex;
+
+    img {
+      height: 50px;
+    }
+
+    p {
+      margin-top: 10px;
+      font-size: 15px;
+    }
+  }
+
+  .nav-line {
+    width: 160px;
+    height: 3px;
+    background-color: transparent;
+    position: absolute;
+    z-index: 99;
+    top: 45px;
+    transition: all 0.5s;
+  }
+
+  .nav-item {
+    height: calc(100% - 14px);
+    margin: 6px 0 3px 0;
+    padding: 0 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    border-radius: 5px 5px 0 0;
+    transition: all 0.3s;
+    font-weight: 500;
+    font-size: 15px;
+    text-indent: -10px;
+    font-weight: bold;
+    border-bottom: 5px solid transparent;
+
+    &:hover {
+      transition: all 0.6s;
+      background-color: $nav-item-hover;
+      box-shadow: 0px 0px 2px $nav-item-hover-line-color;
+      // border-bottom: 5px solid #137548;
+    }
+  }
+}
+
+// 网页内容
+article {
+  height: 100%;
+  width: 100%;
+  display: grid;
+  justify-content: center;
+  grid-template-columns: repeat(auto-fill, 250px);
+  grid-template-rows: repeat(auto-fill, 250px);
+  gap: 20px;
+  padding-top: 20px;
+
+  .section-card {
+    border-radius: $card-radius;
+    background-color: $card-bgColor;
+    box-shadow: $card-shadow;
+    background-repeat: no-repeat;
+    background-size: 100%;
+    overflow: hidden;
+
+    .section-card-item {
+      transition: all 1s;
+      display: flex;
+      flex-direction: column;
+      justify-content: end;
+      height: 250px;
+      width: 250px;
+      transform: translateY(300px);
+      background-image: linear-gradient(to top, #ffffffe1 40%, #00000000);
+
+      .title {
+        font-size: 20px;
+        font-weight: bold;
+        margin-left: 15px;
+        margin-top: 0;
+        margin-bottom: 10px;
+      }
+
+      .info {
+        margin-top: 0;
+        margin-left: 15px;
+        margin-right: 10px;
+        font-size: 15px;
+      }
+    }
+  }
+}

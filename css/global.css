@@ -1,0 +1,17 @@
+body,
+html {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  background-color: #e7e7e7;
+}
+
+* {
+  font-family: "varela-round";
+  color: #3a3a3a;
+}
+
+@font-face {
+  font-family: "varela-round";
+  src: url("/fonts/varela-round.ttf");
+}/*# sourceMappingURL=global.css.map */
